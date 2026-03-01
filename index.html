@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interactive Image Gallery</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="brand-wrap">
+            <img src="logo.png" alt="Website Logo" class="web-logo">
+            <h1 class="site-title">Image Gallery</h1>
+        </div>
+    </header>
+
+    <main class="container">
+        <nav class="filter-nav" aria-label="Image categories">
+            <button class="filter-btn is-active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="nature">Nature</button>
+            <button class="filter-btn" data-filter="architecture">Architecture</button>
+            <button class="filter-btn" data-filter="animals">Animals</button>
+        </nav>
+
+        <section class="gallery" id="gallery">
+            <article class="gallery-item" data-category="nature">
+                <img src="nature-1.jpg" alt="Mountain lake in nature" loading="lazy">
+            </article>
+            <article class="gallery-item" data-category="architecture">
+                <img src="architecture-1.jpg" alt="Modern architecture building" loading="lazy">
+            </article>
+            <article class="gallery-item" data-category="animals">
+                <img src="animal-1.jpg" alt="Fox in forest" loading="lazy">
+            </article>
+            <article class="gallery-item" data-category="nature">
+                <img src="nature-2.jpg" alt="Foggy green forest" loading="lazy">
+            </article>
+            <article class="gallery-item" data-category="architecture">
+                <img src="architecture-2.jpg" alt="City skyline architecture" loading="lazy">
+            </article>
+            <article class="gallery-item" data-category="animals">
+                <img src="animal-2.jpg" alt="Elephant in wild" loading="lazy">
+            </article>
+            <article class="gallery-item" data-category="nature">
+                <img src="nature-3.jpg" alt="Foggy green forest" loading="lazy">
+            </article>
+            <article class="gallery-item" data-category="architecture">
+                <img src="architecture-3.jpg" alt="City skyline architecture" loading="lazy">
+            </article>
+            <article class="gallery-item" data-category="animals">
+                <img src="animal-3.jpg" alt="Elephant in wild" loading="lazy">
+            </article>
+        </section>
+    </main>
+
+    <div class="lightbox" id="lightbox" aria-hidden="true">
+        <button class="lightbox-btn close-btn" id="closeBtn" aria-label="Close view">×</button>
+        <button class="lightbox-btn nav-btn prev-btn" id="prevBtn" aria-label="Previous image">❮</button>
+        <img id="lightboxImage" class="lightbox-image" alt="Expanded preview">
+        <button class="lightbox-btn nav-btn next-btn" id="nextBtn" aria-label="Next image">❯</button>
+    </div>
+
+    <script src="script.js"></script>
+        </div>
+</body>
+</html>
